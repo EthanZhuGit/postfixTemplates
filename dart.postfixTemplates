@@ -1,0 +1,2 @@
+.logd : log a variable
+    ANY → Log.d(TAG, "$methodName*:dartFunctionName()$: $expr$=\${$expr$}")

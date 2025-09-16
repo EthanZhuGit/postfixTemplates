@@ -1,0 +1,2 @@
+.logd : log a variable
+	NON_VOID [android.util.Log]  → android.util.Log.d(TAG, "$methodName*:methodName()$: $expr$="+$expr$);
